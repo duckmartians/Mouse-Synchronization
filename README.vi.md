@@ -37,7 +37,7 @@ Tải bản mới nhất từ **[Releases](https://github.com/duckmartians/Mouse
 
 1. **Giải nén** tệp `.zip` vừa tải vào thư mục bất kỳ (chuột phải → **Extract All…**). Không có trình cài đặt.
 2. Mở thư mục vừa giải nén và chạy **`Mouse Synchronization.exe`**.
-3. Nếu hiện bảng **"Windows protected your PC"** (SmartScreen): bấm **More info** → **Run anyway**. *(App không ký bằng chứng chỉ của Microsoft nên có thể bị cảnh báo - không phải virus.)*
+3. Nếu hiện bảng **"Windows protected your PC"** (SmartScreen): bấm **More info** → **Run anyway**. *(App đã được ký số bởi nhà phát hành DUCKMARTIANS. Bản mới phát hành vẫn có thể bị cảnh báo cho tới khi đủ uy tín với SmartScreen - không phải virus.)*
 4. Giữ nguyên cả thư mục - tệp `.exe` cần các tệp đi kèm bên cạnh. Muốn gỡ app thì chỉ cần xoá thư mục.
 
 </details>
@@ -160,4 +160,4 @@ Ngoài ra không lưu gì khác, và app không gửi dữ liệu đi đâu - th
 
 **"Mở thêm" mở ra bản sao rồi tự đóng ngay** - chương trình đó chỉ cho chạy một bản.
 
-**Windows chặn ở bảng "Windows protected your PC"** - bấm **More info → Run anyway**. App không ký bằng chứng chỉ của Microsoft - không phải virus.
+**Windows chặn ở bảng "Windows protected your PC"** - bấm **More info → Run anyway**. App đã được ký số bởi DUCKMARTIANS (chuột phải file `.exe` → **Properties** → **Digital Signatures** để kiểm tra). Bản mới vẫn có thể bị cảnh báo một thời gian - không phải virus.

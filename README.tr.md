@@ -37,7 +37,7 @@ En son sürümü **[Releases](https://github.com/duckmartians/Mouse-Synchronizat
 
 1. İndirdiğiniz `.zip` dosyasını istediğiniz bir klasöre **çıkarın** (sağ tık → **Tümünü Ayıkla…**). Kurulum programı yoktur.
 2. Çıkarılan klasörü açın ve **`Mouse Synchronization.exe`** dosyasını çalıştırın.
-3. **"Windows bilgisayarınızı korudu"** (SmartScreen) uyarısı çıkarsa: **Ek bilgi** → **Yine de çalıştır**'a tıklayın. *(Uygulama Microsoft sertifikasıyla imzalanmadığı için işaretlenebilir - virüs değildir.)*
+3. **"Windows bilgisayarınızı korudu"** (SmartScreen) uyarısı çıkarsa: **Ek bilgi** → **Yine de çalıştır**'a tıklayın. *(Uygulama, yayıncı DUCKMARTIANS tarafından dijital olarak imzalanmıştır. Yeni çıkan bir sürüm SmartScreen'de itibar kazanana kadar yine de işaretlenebilir - virüs değildir.)*
 4. Klasörün tamamını bir arada tutun - `.exe` yanındaki dosyalara ihtiyaç duyar. Uygulamayı kaldırmak için klasörü silmeniz yeterli.
 
 </details>
@@ -160,4 +160,4 @@ Başka hiçbir şey kaydedilmez ve uygulama hiçbir yere veri göndermez - fare 
 
 **"Daha fazla aç" hemen kapanan bir kopya açıyor** - o program kendisinin yalnızca bir kopyasına izin veriyor.
 
-**Windows "Windows bilgisayarınızı korudu" ile engelliyor** - **Ek bilgi → Yine de çalıştır**'a tıklayın. Uygulama Microsoft sertifikasıyla imzalanmamıştır - virüs değildir.
+**Windows "Windows bilgisayarınızı korudu" ile engelliyor** - **Ek bilgi → Yine de çalıştır**'a tıklayın. Uygulama DUCKMARTIANS tarafından dijital olarak imzalanmıştır (kontrol için `.exe`'ye sağ tıklayın → **Özellikler** → **Dijital İmzalar**). Yeni bir sürüm bir süre işaretlenebilir - virüs değildir.

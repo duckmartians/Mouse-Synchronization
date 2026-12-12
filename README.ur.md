@@ -37,7 +37,7 @@
 
 1. ڈاؤن لوڈ کی گئی `.zip` فائل کو کسی بھی فولڈر میں **ان زِپ** کریں (رائٹ کلک → **Extract All…**)۔ کوئی انسٹالر نہیں ہے۔
 2. نکالا گیا فولڈر کھولیں اور **`Mouse Synchronization.exe`** چلائیں۔
-3. اگر **"Windows protected your PC"** (SmartScreen) نظر آئے: **More info** → **Run anyway** پر کلک کریں۔ *(ایپ Microsoft سرٹیفکیٹ سے سائن نہیں ہے، اس لیے اسے فلیگ کیا جا سکتا ہے - یہ وائرس نہیں ہے۔)*
+3. اگر **"Windows protected your PC"** (SmartScreen) نظر آئے: **More info** → **Run anyway** پر کلک کریں۔ *(ایپ پر ناشر DUCKMARTIANS کے ڈیجیٹل دستخط ہیں۔ نیا ورژن SmartScreen پر ساکھ بننے تک فلیگ ہو سکتا ہے - یہ وائرس نہیں ہے۔)*
 4. پورا فولڈر ایک ساتھ رکھیں - `.exe` کو اپنے ساتھ والی فائلوں کی ضرورت ہوتی ہے۔ ایپ ہٹانے کے لیے بس فولڈر ڈیلیٹ کر دیں۔
 
 </details>
@@ -160,4 +160,4 @@ Mouse Synchronization **مفت** ہے: کوئی اکاؤنٹ نہیں، کوئی
 
 **"مزید کھولیں" ایسی کاپی کھولتا ہے جو فوراً بند ہو جاتی ہے** - وہ پروگرام اپنی صرف ایک کاپی چلنے دیتا ہے۔
 
-**Windows "Windows protected your PC" پر روک دیتا ہے** - **More info → Run anyway** پر کلک کریں۔ ایپ Microsoft سرٹیفکیٹ سے سائن نہیں ہے - یہ وائرس نہیں ہے۔
+**Windows "Windows protected your PC" پر روک دیتا ہے** - **More info → Run anyway** پر کلک کریں۔ ایپ پر DUCKMARTIANS کے ڈیجیٹل دستخط ہیں (جانچنے کے لیے `.exe` پر رائٹ کلک → **Properties** → **Digital Signatures**)۔ نیا ورژن کچھ عرصہ فلیگ ہو سکتا ہے - یہ وائرس نہیں ہے۔

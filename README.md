@@ -37,7 +37,7 @@ Download the latest build from **[Releases](https://github.com/duckmartians/Mous
 
 1. **Unzip** the downloaded `.zip` file to any folder you like (right-click → **Extract All…**). There is no installer.
 2. Open the extracted folder and run **`Mouse Synchronization.exe`**.
-3. If **"Windows protected your PC"** (SmartScreen) appears: click **More info** → **Run anyway**. *(The app isn't code-signed with a Microsoft certificate, so it can be flagged - it isn't a virus.)*
+3. If **"Windows protected your PC"** (SmartScreen) appears: click **More info** → **Run anyway**. *(The app is code-signed by publisher DUCKMARTIANS. A newly released version can still be flagged until it builds reputation with SmartScreen - it isn't a virus.)*
 4. Keep the whole folder together - the `.exe` needs the files next to it. To remove the app, just delete the folder.
 
 </details>
@@ -160,4 +160,4 @@ Nothing else is saved, and the app sends nothing anywhere - mouse actions are pa
 
 **"Open more" opens a copy that closes right away** - that program allows only one copy of itself.
 
-**Windows blocks it at "Windows protected your PC"** - click **More info → Run anyway**. The app isn't code-signed with a Microsoft certificate - it isn't a virus.
+**Windows blocks it at "Windows protected your PC"** - click **More info → Run anyway**. The app is code-signed by DUCKMARTIANS (right-click the `.exe` → **Properties** → **Digital Signatures** to check). A new version can still be flagged for a while - it isn't a virus.

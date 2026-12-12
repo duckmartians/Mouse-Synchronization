@@ -37,7 +37,7 @@ Baixe a versão mais recente em **[Releases](https://github.com/duckmartians/Mou
 
 1. **Descompacte** o arquivo `.zip` baixado em qualquer pasta (clique com o botão direito → **Extrair Tudo…**). Não há instalador.
 2. Abra a pasta extraída e execute **`Mouse Synchronization.exe`**.
-3. Se aparecer **"O Windows protegeu o computador"** (SmartScreen): clique em **Mais informações** → **Executar assim mesmo**. *(O app não é assinado com um certificado da Microsoft, por isso pode ser sinalizado - não é vírus.)*
+3. Se aparecer **"O Windows protegeu o computador"** (SmartScreen): clique em **Mais informações** → **Executar assim mesmo**. *(O app é assinado digitalmente pelo editor DUCKMARTIANS. Uma versão recém-lançada ainda pode ser sinalizada até ganhar reputação no SmartScreen - não é vírus.)*
 4. Mantenha a pasta inteira junta - o `.exe` precisa dos arquivos ao lado dele. Para remover o app, basta excluir a pasta.
 
 </details>
@@ -160,4 +160,4 @@ Nada mais é salvo, e o app não envia nada para lugar nenhum - as ações do mo
 
 **"Abrir mais" abre uma cópia que fecha na hora** - esse programa só permite uma cópia de si mesmo.
 
-**O Windows bloqueia com "O Windows protegeu o computador"** - clique em **Mais informações → Executar assim mesmo**. O app não é assinado com um certificado da Microsoft - não é vírus.
+**O Windows bloqueia com "O Windows protegeu o computador"** - clique em **Mais informações → Executar assim mesmo**. O app é assinado digitalmente por DUCKMARTIANS (clique com o botão direito no `.exe` → **Propriedades** → **Assinaturas Digitais** para conferir). Uma versão nova ainda pode ser sinalizada por um tempo - não é vírus.
