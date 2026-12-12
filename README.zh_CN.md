@@ -28,17 +28,17 @@
 
 | 你的电脑 | 下载 | 说明 |
 |---|---|---|
-| 🪟 **Windows** | [Windows (.zip)](https://github.com/duckmartians/Mouse-Synchronization/releases/latest) | 文件名为 [`Mouse-Synchronization_v<版本号>.zip`](https://github.com/duckmartians/Mouse-Synchronization/releases/latest)。没有 macOS 版本。 |
+| 🪟 **Windows** | [Mouse-Synchronization-setup.exe](https://github.com/duckmartians/Mouse-Synchronization/releases/latest/download/Mouse-Synchronization-setup.exe) | 适用于 Windows 10/11（64 位）的安装程序，无需管理员权限。没有 macOS 版本。 |
 
-### 第 2 步 - 解压并运行
+### 第 2 步 - 安装
 
 <details open>
 <summary><b>🪟 在 Windows 上</b></summary>
 
-1. 将下载的 `.zip` 文件**解压**到任意文件夹（右键 → **全部解压缩…**）。没有安装程序。
-2. 打开解压后的文件夹，运行 **`Mouse Synchronization.exe`**。
-3. 如果出现 **"Windows 已保护你的电脑"**（SmartScreen）：点击 **更多信息** → **仍要运行**。*（本应用已由发布者 DUCKMARTIANS 进行数字签名。新发布的版本在 SmartScreen 积累信誉之前仍可能被标记，它不是病毒。）*
-4. 请保持整个文件夹完整--`.exe` 需要它旁边的文件。要卸载应用，直接删除该文件夹即可。
+1. 打开下载的 **`Mouse-Synchronization-setup.exe`**。
+2. 如果出现 **"Windows 已保护你的电脑"**（SmartScreen）：点击 **更多信息** → **仍要运行**。*（本应用已由发布者 DUCKMARTIANS 进行数字签名。新发布的版本在 SmartScreen 积累信誉之前仍可能被标记，它不是病毒。）*
+3. 按照安装程序完成安装（只为你的账户安装，不需要管理员权限）。可以勾选 **Create a desktop shortcut** 创建桌面快捷方式。
+4. 从 **开始菜单** 或 **桌面** 快捷方式打开应用。卸载：**设置 → 应用 → 已安装的应用 → Mouse Synchronization → 卸载**。
 
 </details>
 

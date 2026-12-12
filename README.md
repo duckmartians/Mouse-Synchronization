@@ -28,17 +28,17 @@ Download the latest build from **[Releases](https://github.com/duckmartians/Mous
 
 | Your machine | Download | Notes |
 |---|---|---|
-| 🪟 **Windows** | [Windows (.zip)](https://github.com/duckmartians/Mouse-Synchronization/releases/latest) | The file is named [`Mouse-Synchronization_v<version>.zip`](https://github.com/duckmartians/Mouse-Synchronization/releases/latest). There is no macOS version. |
+| 🪟 **Windows** | [Mouse-Synchronization-setup.exe](https://github.com/duckmartians/Mouse-Synchronization/releases/latest/download/Mouse-Synchronization-setup.exe) | Installer for Windows 10/11 (64-bit), no admin rights needed. There is no macOS version. |
 
-### Step 2 - Unzip and run
+### Step 2 - Install
 
 <details open>
 <summary><b>🪟 On Windows</b></summary>
 
-1. **Unzip** the downloaded `.zip` file to any folder you like (right-click → **Extract All…**). There is no installer.
-2. Open the extracted folder and run **`Mouse Synchronization.exe`**.
-3. If **"Windows protected your PC"** (SmartScreen) appears: click **More info** → **Run anyway**. *(The app is code-signed by publisher DUCKMARTIANS. A newly released version can still be flagged until it builds reputation with SmartScreen - it isn't a virus.)*
-4. Keep the whole folder together - the `.exe` needs the files next to it. To remove the app, just delete the folder.
+1. Open the downloaded **`Mouse-Synchronization-setup.exe`**.
+2. If **"Windows protected your PC"** (SmartScreen) appears: click **More info** → **Run anyway**. *(The app is code-signed by publisher DUCKMARTIANS. A newly released version can still be flagged until it builds reputation with SmartScreen - it isn't a virus.)*
+3. Follow the installer to the end (it installs just for you, no admin prompt). You can tick **Create a desktop shortcut**.
+4. Open the app from the **Start Menu** or the **Desktop** shortcut. To remove it: **Settings → Apps → Installed apps → Mouse Synchronization → Uninstall**.
 
 </details>
 

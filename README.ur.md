@@ -28,17 +28,17 @@
 
 | آپ کا کمپیوٹر | ڈاؤن لوڈ | نوٹ |
 |---|---|---|
-| 🪟 **Windows** | [Windows (.zip)](https://github.com/duckmartians/Mouse-Synchronization/releases/latest) | فائل کا نام [`Mouse-Synchronization_v<ورژن>.zip`](https://github.com/duckmartians/Mouse-Synchronization/releases/latest) ہے۔ macOS ورژن موجود نہیں۔ |
+| 🪟 **Windows** | [Mouse-Synchronization-setup.exe](https://github.com/duckmartians/Mouse-Synchronization/releases/latest/download/Mouse-Synchronization-setup.exe) | Windows 10/11 (64-bit) کے لیے انسٹالر، ایڈمن اجازت کی ضرورت نہیں۔ macOS ورژن موجود نہیں۔ |
 
-### مرحلہ 2 - ان زِپ کریں اور چلائیں
+### مرحلہ 2 - انسٹال کریں
 
 <details open>
 <summary><b>🪟 Windows پر</b></summary>
 
-1. ڈاؤن لوڈ کی گئی `.zip` فائل کو کسی بھی فولڈر میں **ان زِپ** کریں (رائٹ کلک → **Extract All…**)۔ کوئی انسٹالر نہیں ہے۔
-2. نکالا گیا فولڈر کھولیں اور **`Mouse Synchronization.exe`** چلائیں۔
-3. اگر **"Windows protected your PC"** (SmartScreen) نظر آئے: **More info** → **Run anyway** پر کلک کریں۔ *(ایپ پر ناشر DUCKMARTIANS کے ڈیجیٹل دستخط ہیں۔ نیا ورژن SmartScreen پر ساکھ بننے تک فلیگ ہو سکتا ہے - یہ وائرس نہیں ہے۔)*
-4. پورا فولڈر ایک ساتھ رکھیں - `.exe` کو اپنے ساتھ والی فائلوں کی ضرورت ہوتی ہے۔ ایپ ہٹانے کے لیے بس فولڈر ڈیلیٹ کر دیں۔
+1. ڈاؤن لوڈ کی گئی **`Mouse-Synchronization-setup.exe`** کھولیں۔
+2. اگر **"Windows protected your PC"** (SmartScreen) نظر آئے: **More info** → **Run anyway** پر کلک کریں۔ *(ایپ پر ناشر DUCKMARTIANS کے ڈیجیٹل دستخط ہیں۔ نیا ورژن SmartScreen پر ساکھ بننے تک فلیگ ہو سکتا ہے - یہ وائرس نہیں ہے۔)*
+3. انسٹالر کی ہدایات آخر تک مانیں (یہ صرف آپ کے اکاؤنٹ کے لیے انسٹال ہوتا ہے، ایڈمن اجازت نہیں مانگتا)۔ چاہیں تو **Create a desktop shortcut** پر ٹِک کریں۔
+4. ایپ **Start Menu** یا **Desktop** شارٹ کٹ سے کھولیں۔ ہٹانے کے لیے: **Settings → Apps → Installed apps → Mouse Synchronization → Uninstall**۔
 
 </details>
 

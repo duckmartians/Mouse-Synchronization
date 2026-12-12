@@ -28,17 +28,17 @@ En son sürümü **[Releases](https://github.com/duckmartians/Mouse-Synchronizat
 
 | Bilgisayarınız | İndir | Not |
 |---|---|---|
-| 🪟 **Windows** | [Windows (.zip)](https://github.com/duckmartians/Mouse-Synchronization/releases/latest) | Dosyanın adı [`Mouse-Synchronization_v<sürüm>.zip`](https://github.com/duckmartians/Mouse-Synchronization/releases/latest). macOS sürümü yoktur. |
+| 🪟 **Windows** | [Mouse-Synchronization-setup.exe](https://github.com/duckmartians/Mouse-Synchronization/releases/latest/download/Mouse-Synchronization-setup.exe) | Windows 10/11 (64 bit) için kurulum programı, yönetici izni gerekmez. macOS sürümü yoktur. |
 
-### Adım 2 - Zipten çıkarın ve çalıştırın
+### Adım 2 - Kurun
 
 <details open>
 <summary><b>🪟 Windows'ta</b></summary>
 
-1. İndirdiğiniz `.zip` dosyasını istediğiniz bir klasöre **çıkarın** (sağ tık → **Tümünü Ayıkla…**). Kurulum programı yoktur.
-2. Çıkarılan klasörü açın ve **`Mouse Synchronization.exe`** dosyasını çalıştırın.
-3. **"Windows bilgisayarınızı korudu"** (SmartScreen) uyarısı çıkarsa: **Ek bilgi** → **Yine de çalıştır**'a tıklayın. *(Uygulama, yayıncı DUCKMARTIANS tarafından dijital olarak imzalanmıştır. Yeni çıkan bir sürüm SmartScreen'de itibar kazanana kadar yine de işaretlenebilir - virüs değildir.)*
-4. Klasörün tamamını bir arada tutun - `.exe` yanındaki dosyalara ihtiyaç duyar. Uygulamayı kaldırmak için klasörü silmeniz yeterli.
+1. İndirdiğiniz **`Mouse-Synchronization-setup.exe`** dosyasını açın.
+2. **"Windows bilgisayarınızı korudu"** (SmartScreen) uyarısı çıkarsa: **Ek bilgi** → **Yine de çalıştır**'a tıklayın. *(Uygulama, yayıncı DUCKMARTIANS tarafından dijital olarak imzalanmıştır. Yeni çıkan bir sürüm SmartScreen'de itibar kazanana kadar yine de işaretlenebilir - virüs değildir.)*
+3. Kurulum programını sonuna kadar izleyin (yalnızca sizin hesabınıza kurulur, yönetici izni istemez). İsterseniz **Create a desktop shortcut** kutusunu işaretleyin.
+4. Uygulamayı **Başlat menüsünden** veya **Masaüstü** kısayolundan açın. Kaldırmak için: **Ayarlar → Uygulamalar → Yüklü uygulamalar → Mouse Synchronization → Kaldır**.
 
 </details>
 

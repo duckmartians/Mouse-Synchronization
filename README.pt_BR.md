@@ -28,17 +28,17 @@ Baixe a versão mais recente em **[Releases](https://github.com/duckmartians/Mou
 
 | Seu computador | Download | Observações |
 |---|---|---|
-| 🪟 **Windows** | [Windows (.zip)](https://github.com/duckmartians/Mouse-Synchronization/releases/latest) | O arquivo se chama [`Mouse-Synchronization_v<versão>.zip`](https://github.com/duckmartians/Mouse-Synchronization/releases/latest). Não há versão para macOS. |
+| 🪟 **Windows** | [Mouse-Synchronization-setup.exe](https://github.com/duckmartians/Mouse-Synchronization/releases/latest/download/Mouse-Synchronization-setup.exe) | Instalador para Windows 10/11 (64 bits), sem precisar de direitos de administrador. Não há versão para macOS. |
 
-### Passo 2 - Descompactar e executar
+### Passo 2 - Instalar
 
 <details open>
 <summary><b>🪟 No Windows</b></summary>
 
-1. **Descompacte** o arquivo `.zip` baixado em qualquer pasta (clique com o botão direito → **Extrair Tudo…**). Não há instalador.
-2. Abra a pasta extraída e execute **`Mouse Synchronization.exe`**.
-3. Se aparecer **"O Windows protegeu o computador"** (SmartScreen): clique em **Mais informações** → **Executar assim mesmo**. *(O app é assinado digitalmente pelo editor DUCKMARTIANS. Uma versão recém-lançada ainda pode ser sinalizada até ganhar reputação no SmartScreen - não é vírus.)*
-4. Mantenha a pasta inteira junta - o `.exe` precisa dos arquivos ao lado dele. Para remover o app, basta excluir a pasta.
+1. Abra o arquivo **`Mouse-Synchronization-setup.exe`** baixado.
+2. Se aparecer **"O Windows protegeu o computador"** (SmartScreen): clique em **Mais informações** → **Executar assim mesmo**. *(O app é assinado digitalmente pelo editor DUCKMARTIANS. Uma versão recém-lançada ainda pode ser sinalizada até ganhar reputação no SmartScreen - não é vírus.)*
+3. Siga o instalador até o fim (instala só para o seu usuário, sem pedir administrador). Se quiser, marque **Create a desktop shortcut**.
+4. Abra o app pelo **Menu Iniciar** ou pelo atalho na **Área de Trabalho**. Para remover: **Configurações → Aplicativos → Aplicativos instalados → Mouse Synchronization → Desinstalar**.
 
 </details>
 

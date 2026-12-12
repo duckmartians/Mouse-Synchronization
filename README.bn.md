@@ -28,17 +28,17 @@
 
 | আপনার কম্পিউটার | ডাউনলোড | নোট |
 |---|---|---|
-| 🪟 **Windows** | [Windows (.zip)](https://github.com/duckmartians/Mouse-Synchronization/releases/latest) | ফাইলের নাম [`Mouse-Synchronization_v<সংস্করণ>.zip`](https://github.com/duckmartians/Mouse-Synchronization/releases/latest)। macOS সংস্করণ নেই। |
+| 🪟 **Windows** | [Mouse-Synchronization-setup.exe](https://github.com/duckmartians/Mouse-Synchronization/releases/latest/download/Mouse-Synchronization-setup.exe) | Windows 10/11 (64-bit)-এর ইনস্টলার, অ্যাডমিন অনুমতি লাগে না। macOS সংস্করণ নেই। |
 
-### ধাপ ২ - আনজিপ করে চালান
+### ধাপ ২ - ইনস্টল করুন
 
 <details open>
 <summary><b>🪟 Windows-এ</b></summary>
 
-1. ডাউনলোড করা `.zip` ফাইলটি যেকোনো ফোল্ডারে **আনজিপ** করুন (রাইট-ক্লিক → **Extract All…**)। কোনো ইনস্টলার নেই।
-2. আনজিপ করা ফোল্ডারটি খুলে **`Mouse Synchronization.exe`** চালান।
-3. যদি **"Windows protected your PC"** (SmartScreen) দেখায়: **More info** → **Run anyway** ক্লিক করুন। *(অ্যাপটি প্রকাশক DUCKMARTIANS-এর ডিজিটাল স্বাক্ষরযুক্ত। নতুন সংস্করণ SmartScreen-এ পরিচিতি না পাওয়া পর্যন্ত সতর্কবার্তা আসতে পারে - এটি ভাইরাস নয়।)*
-4. পুরো ফোল্ডারটি একসঙ্গে রাখুন - `.exe`-এর পাশের ফাইলগুলো দরকার হয়। অ্যাপ সরাতে শুধু ফোল্ডারটি মুছে দিন।
+1. ডাউনলোড করা **`Mouse-Synchronization-setup.exe`** খুলুন।
+2. যদি **"Windows protected your PC"** (SmartScreen) দেখায়: **More info** → **Run anyway** ক্লিক করুন। *(অ্যাপটি প্রকাশক DUCKMARTIANS-এর ডিজিটাল স্বাক্ষরযুক্ত। নতুন সংস্করণ SmartScreen-এ পরিচিতি না পাওয়া পর্যন্ত সতর্কবার্তা আসতে পারে - এটি ভাইরাস নয়।)*
+3. শেষ পর্যন্ত ইনস্টলারের নির্দেশ মেনে চলুন (শুধু আপনার অ্যাকাউন্টে ইনস্টল হয়, অ্যাডমিন অনুমতি চায় না)। চাইলে **Create a desktop shortcut** টিক দিন।
+4. **Start Menu** বা **Desktop**-এর শর্টকাট থেকে অ্যাপ খুলুন। সরাতে: **Settings → Apps → Installed apps → Mouse Synchronization → Uninstall**।
 
 </details>
 

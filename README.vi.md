@@ -28,17 +28,17 @@ Tải bản mới nhất từ **[Releases](https://github.com/duckmartians/Mouse
 
 | Máy của bạn | Tải tệp | Ghi chú |
 |---|---|---|
-| 🪟 **Windows** | [Windows (.zip)](https://github.com/duckmartians/Mouse-Synchronization/releases/latest) | Tệp có tên [`Mouse-Synchronization_v<phiên bản>.zip`](https://github.com/duckmartians/Mouse-Synchronization/releases/latest). Không có bản macOS. |
+| 🪟 **Windows** | [Mouse-Synchronization-setup.exe](https://github.com/duckmartians/Mouse-Synchronization/releases/latest/download/Mouse-Synchronization-setup.exe) | Bộ cài cho Windows 10/11 (64-bit), không cần quyền admin. Không có bản macOS. |
 
-### Bước 2 - Giải nén và chạy
+### Bước 2 - Cài đặt
 
 <details open>
 <summary><b>🪟 Trên Windows</b></summary>
 
-1. **Giải nén** tệp `.zip` vừa tải vào thư mục bất kỳ (chuột phải → **Extract All…**). Không có trình cài đặt.
-2. Mở thư mục vừa giải nén và chạy **`Mouse Synchronization.exe`**.
-3. Nếu hiện bảng **"Windows protected your PC"** (SmartScreen): bấm **More info** → **Run anyway**. *(App đã được ký số bởi nhà phát hành DUCKMARTIANS. Bản mới phát hành vẫn có thể bị cảnh báo cho tới khi đủ uy tín với SmartScreen - không phải virus.)*
-4. Giữ nguyên cả thư mục - tệp `.exe` cần các tệp đi kèm bên cạnh. Muốn gỡ app thì chỉ cần xoá thư mục.
+1. Mở tệp **`Mouse-Synchronization-setup.exe`** vừa tải.
+2. Nếu hiện bảng **"Windows protected your PC"** (SmartScreen): bấm **More info** → **Run anyway**. *(App đã được ký số bởi nhà phát hành DUCKMARTIANS. Bản mới phát hành vẫn có thể bị cảnh báo cho tới khi đủ uy tín với SmartScreen - không phải virus.)*
+3. Làm theo trình cài đặt tới khi xong (cài riêng cho tài khoản của bạn, không hỏi quyền admin). Có thể tick **Create a desktop shortcut** để có lối tắt ngoài Desktop.
+4. Mở app từ **Start Menu** hoặc lối tắt trên **Desktop**. Muốn gỡ: **Settings → Apps → Installed apps → Mouse Synchronization → Uninstall**.
 
 </details>
 
