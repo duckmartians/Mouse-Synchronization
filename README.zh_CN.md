@@ -63,8 +63,16 @@ Mouse Synchronization **完全免费**：无需账号、无需激活码、没有
 
 ## 功能
 
-<img width="1100" alt="Mouse Synchronization" src="docs/screenshots/en/main.png" />
-<img width="1919" height="1032" alt="Mouse Synchronization" src="https://github.com/user-attachments/assets/c93fee4f-a696-451e-894b-94fe3312fd58" />
+<p align="center"><img src="docs/screenshots/en/cover.webp" alt="Mouse Synchronization" width="900"></p>
+
+<p align="center">
+  <img src="docs/screenshots/en/main.webp" alt="Star the leader window" width="48%">
+  <img src="docs/screenshots/en/running.webp" alt="One mouse, many windows" width="48%">
+  <img src="docs/screenshots/en/search.webp" alt="Find and add windows" width="48%">
+  <img src="docs/screenshots/en/arrange.webp" alt="Arrange into a grid" width="48%">
+  <img src="docs/screenshots/en/hotkeys.webp" alt="Hotkeys" width="48%">
+  <img src="docs/screenshots/en/languages.webp" alt="Nine languages" width="48%">
+</p>
 
 - **一个鼠标，多个窗口**--主控窗口内的左键、右键、中键点击、滚动和按住拖动，会同时发送到同步列表中的每个窗口。只同步鼠标，不同步键盘。
 - **按窗口比例同步**--当窗口大小或位置不同时，按*相对*位置而不是精确坐标来匹配操作。

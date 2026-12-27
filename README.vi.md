@@ -63,8 +63,16 @@ Muốn dừng, bấm **Dừng đồng bộ** (hoặc **Ctrl + 2**). Nghỉ nhanh
 
 ## Tính năng
 
-<img width="1100" alt="Mouse Synchronization" src="docs/screenshots/vi/main.png" />
-<img width="1919" height="1032" alt="Mouse Synchronization" src="https://github.com/user-attachments/assets/c93fee4f-a696-451e-894b-94fe3312fd58" />
+<p align="center"><img src="docs/screenshots/vi/cover.webp" alt="Mouse Synchronization" width="900"></p>
+
+<p align="center">
+  <img src="docs/screenshots/vi/main.webp" alt="Gắn sao cửa sổ chính" width="48%">
+  <img src="docs/screenshots/vi/running.webp" alt="Một chuột, nhiều cửa sổ" width="48%">
+  <img src="docs/screenshots/vi/search.webp" alt="Tìm và thêm cửa sổ" width="48%">
+  <img src="docs/screenshots/vi/arrange.webp" alt="Sắp xếp thành lưới" width="48%">
+  <img src="docs/screenshots/vi/hotkeys.webp" alt="Phím tắt" width="48%">
+  <img src="docs/screenshots/vi/languages.webp" alt="Chín ngôn ngữ" width="48%">
+</p>
 
 - **Một chuột, nhiều cửa sổ** - nhấp trái, phải, giữa, cuộn và nhấp-và-kéo trong cửa sổ chính được gửi đồng thời sang mọi cửa sổ trong Danh sách đồng bộ. Chỉ đồng bộ chuột, không đồng bộ bàn phím.
 - **Đồng bộ theo tỷ lệ cửa sổ** - khi các cửa sổ khác kích thước hoặc vị trí, thao tác được khớp theo vị trí *tương đối* thay vì toạ độ chính xác.

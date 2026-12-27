@@ -63,8 +63,16 @@ Mouse Synchronization **मुफ़्त** है: कोई अकाउं�
 
 ## सुविधाएँ
 
-<img width="1100" alt="Mouse Synchronization" src="docs/screenshots/en/main.png" />
-<img width="1919" height="1032" alt="Mouse Synchronization" src="https://github.com/user-attachments/assets/c93fee4f-a696-451e-894b-94fe3312fd58" />
+<p align="center"><img src="docs/screenshots/en/cover.webp" alt="Mouse Synchronization" width="900"></p>
+
+<p align="center">
+  <img src="docs/screenshots/en/main.webp" alt="Star the leader window" width="48%">
+  <img src="docs/screenshots/en/running.webp" alt="One mouse, many windows" width="48%">
+  <img src="docs/screenshots/en/search.webp" alt="Find and add windows" width="48%">
+  <img src="docs/screenshots/en/arrange.webp" alt="Arrange into a grid" width="48%">
+  <img src="docs/screenshots/en/hotkeys.webp" alt="Hotkeys" width="48%">
+  <img src="docs/screenshots/en/languages.webp" alt="Nine languages" width="48%">
+</p>
 
 - **एक माउस, कई विंडो** - लीडर विंडो के अंदर लेफ़्ट, राइट और मिडल क्लिक, स्क्रॉल और क्लिक-और-ड्रैग एक साथ सिंक सूची की हर विंडो में भेजे जाते हैं। सिर्फ़ माउस सिंक होता है, कीबोर्ड नहीं।
 - **विंडो अनुपात के अनुसार सिंक करें** - जब विंडो का आकार या स्थिति अलग हो, तो एक्शन सटीक कोऑर्डिनेट की बजाय *सापेक्ष* स्थिति से मिलाए जाते हैं।

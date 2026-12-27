@@ -63,8 +63,16 @@ Para parar, clique em **Parar sincronização** (ou **Ctrl + 2**). Para uma paus
 
 ## Recursos
 
-<img width="1100" alt="Mouse Synchronization" src="docs/screenshots/en/main.png" />
-<img width="1919" height="1032" alt="Mouse Synchronization" src="https://github.com/user-attachments/assets/c93fee4f-a696-451e-894b-94fe3312fd58" />
+<p align="center"><img src="docs/screenshots/en/cover.webp" alt="Mouse Synchronization" width="900"></p>
+
+<p align="center">
+  <img src="docs/screenshots/en/main.webp" alt="Star the leader window" width="48%">
+  <img src="docs/screenshots/en/running.webp" alt="One mouse, many windows" width="48%">
+  <img src="docs/screenshots/en/search.webp" alt="Find and add windows" width="48%">
+  <img src="docs/screenshots/en/arrange.webp" alt="Arrange into a grid" width="48%">
+  <img src="docs/screenshots/en/hotkeys.webp" alt="Hotkeys" width="48%">
+  <img src="docs/screenshots/en/languages.webp" alt="Nine languages" width="48%">
+</p>
 
 - **Um mouse, várias janelas** - cliques esquerdo, direito e do meio, rolagem e clicar e arrastar dentro da janela líder são enviados ao mesmo tempo para todas as janelas da Lista de sincronização. Só o mouse é sincronizado, não o teclado.
 - **Sincronizar pela proporção da janela** - quando as janelas têm tamanhos ou posições diferentes, as ações são casadas pela posição *relativa* em vez de coordenadas exatas.

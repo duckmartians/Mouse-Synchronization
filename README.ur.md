@@ -63,8 +63,16 @@ Mouse Synchronization **مفت** ہے: کوئی اکاؤنٹ نہیں، کوئی
 
 ## خصوصیات
 
-<img width="1100" alt="Mouse Synchronization" src="docs/screenshots/en/main.png" />
-<img width="1919" height="1032" alt="Mouse Synchronization" src="https://github.com/user-attachments/assets/c93fee4f-a696-451e-894b-94fe3312fd58" />
+<p align="center"><img src="docs/screenshots/en/cover.webp" alt="Mouse Synchronization" width="900"></p>
+
+<p align="center">
+  <img src="docs/screenshots/en/main.webp" alt="Star the leader window" width="48%">
+  <img src="docs/screenshots/en/running.webp" alt="One mouse, many windows" width="48%">
+  <img src="docs/screenshots/en/search.webp" alt="Find and add windows" width="48%">
+  <img src="docs/screenshots/en/arrange.webp" alt="Arrange into a grid" width="48%">
+  <img src="docs/screenshots/en/hotkeys.webp" alt="Hotkeys" width="48%">
+  <img src="docs/screenshots/en/languages.webp" alt="Nine languages" width="48%">
+</p>
 
 - **ایک ماؤس، کئی ونڈوز** - لیڈر ونڈو کے اندر بائیں، دائیں اور درمیانی کلک، اسکرول اور کلک کر کے ڈریگ بیک وقت سِنک فہرست کی ہر ونڈو کو بھیجے جاتے ہیں۔ صرف ماؤس سِنک ہوتا ہے، کی بورڈ نہیں۔
 - **ونڈو تناسب کے مطابق سِنک کریں** - جب ونڈوز کا سائز یا جگہ مختلف ہو، تو عمل درست کوآرڈینیٹس کے بجائے *نسبتی* جگہ کے مطابق ملائے جاتے ہیں۔

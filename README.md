@@ -63,8 +63,16 @@ To stop, click **Stop sync** (or **Ctrl + 2**). To take a quick break without st
 
 ## Features
 
-<img width="1100" alt="Mouse Synchronization" src="docs/screenshots/en/main.png" />
-<img width="1919" height="1032" alt="Mouse Synchronization" src="https://github.com/user-attachments/assets/c93fee4f-a696-451e-894b-94fe3312fd58" />
+<p align="center"><img src="docs/screenshots/en/cover.webp" alt="Mouse Synchronization" width="900"></p>
+
+<p align="center">
+  <img src="docs/screenshots/en/main.webp" alt="Star the leader window" width="48%">
+  <img src="docs/screenshots/en/running.webp" alt="One mouse, many windows" width="48%">
+  <img src="docs/screenshots/en/search.webp" alt="Find and add windows" width="48%">
+  <img src="docs/screenshots/en/arrange.webp" alt="Arrange into a grid" width="48%">
+  <img src="docs/screenshots/en/hotkeys.webp" alt="Hotkeys" width="48%">
+  <img src="docs/screenshots/en/languages.webp" alt="Nine languages" width="48%">
+</p>
 
 - **One mouse, many windows** - left, right and middle clicks, scrolling and click-and-drag inside the leader window are sent at the same time to every window in the Sync list. Only the mouse is synced, not the keyboard.
 - **Sync by window ratio** - when windows differ in size or position, actions are matched by *relative* position instead of exact coordinates.
