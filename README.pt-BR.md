@@ -1,4 +1,4 @@
-<h1 align="center">Mouse Synchronization</h1>
+<h1 align="center">Mouse Synchronization: Controle várias janelas com um único mouse</h1>
 
 <p align="center"><b>Controle várias janelas ao mesmo tempo com um único mouse - clique, role e arraste em uma janela líder, e todas as outras janelas da lista fazem exatamente o mesmo, no mesmo instante.</b></p>
 
@@ -16,18 +16,20 @@
 
 <p align="center">
   <a href="https://github.com/duckmartians/Mouse-Synchronization/releases/latest"><img alt="Baixar para Windows" src="https://img.shields.io/badge/Baixar-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>
-  <a href="https://duckspace.net/en/mouse-sync/"><img alt="duckspace.net" src="https://img.shields.io/badge/Website-duckspace.net-E8590C?style=for-the-badge"></a>
+  <a href="https://duckspace.net/en/mouse-sync/"><img alt="Site" src="https://img.shields.io/badge/Site-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
 
 <p align="center"><a href="https://duckspace.net/en/mouse-sync/"><img alt="Mouse Synchronization - Control many windows with one mouse" src="docs/screenshots/en/cover.webp" width="860"></a></p>
 
-<p align="center"><b><a href="https://duckspace.net/en/mouse-sync/">duckspace.net/en/mouse-sync</a></b></p>
+App gratuito para Windows: cada clique, rolagem e arraste em uma janela líder é repetido no mesmo instante nas outras janelas. Organização em grade e atalhos de teclado.
+
+**Guia completo, capturas de tela e vídeos: [duckspace.net/en/mouse-sync](https://duckspace.net/en/mouse-sync/)**
 
 ---
 
-## Instalação
+## Comece aqui
 
-### Passo 1 - Baixar
+### Baixar
 
 Baixe a versão mais recente em **[Releases](https://github.com/duckmartians/Mouse-Synchronization/releases/latest)**:
 
@@ -35,7 +37,7 @@ Baixe a versão mais recente em **[Releases](https://github.com/duckmartians/Mou
 |---|---|---|
 | 🪟 **Windows** | [Mouse-Synchronization-setup.exe](https://github.com/duckmartians/Mouse-Synchronization/releases/latest/download/Mouse-Synchronization-setup.exe) | Instalador para Windows 10/11 (64 bits), sem precisar de direitos de administrador. Não há versão para macOS. |
 
-### Passo 2 - Instalar
+### Instalação
 
 <details open>
 <summary><b>🪟 No Windows</b></summary>
@@ -47,13 +49,7 @@ Baixe a versão mais recente em **[Releases](https://github.com/duckmartians/Mou
 
 </details>
 
-### Passo 3 - Grátis, sem conta
-
-O Mouse Synchronization é **gratuito**: sem conta, sem chave de ativação, sem anúncios. Não precisa de direitos de administrador para janelas normais (veja a seção Solução de problemas abaixo para janelas executadas como administrador).
-
----
-
-## Primeira execução
+### Primeiros passos
 
 1. **Abra as janelas que você quer controlar** - por exemplo, várias cópias do mesmo programa.
 2. **Execute o Mouse Synchronization.** O painel esquerdo, **Janelas abertas**, lista tudo o que está aberto.
@@ -68,16 +64,7 @@ Para parar, clique em **Parar sincronização** (ou **Ctrl + 2**). Para uma paus
 
 ## Recursos
 
-<p align="center"><img src="docs/screenshots/en/cover.webp" alt="Mouse Synchronization" width="900"></p>
-
-<p align="center">
-  <img src="docs/screenshots/en/main.webp" alt="Star the leader window" width="48%">
-  <img src="docs/screenshots/en/running.webp" alt="One mouse, many windows" width="48%">
-  <img src="docs/screenshots/en/search.webp" alt="Find and add windows" width="48%">
-  <img src="docs/screenshots/en/arrange.webp" alt="Arrange into a grid" width="48%">
-  <img src="docs/screenshots/en/hotkeys.webp" alt="Hotkeys" width="48%">
-  <img src="docs/screenshots/en/languages.webp" alt="Nine languages" width="48%">
-</p>
+<img alt="Mouse Synchronization: Mouse Synchronization" src="docs/screenshots/en/running.webp" width="760">
 
 - **Um mouse, várias janelas** - cliques esquerdo, direito e do meio, rolagem e clicar e arrastar dentro da janela líder são enviados ao mesmo tempo para todas as janelas da Lista de sincronização. Só o mouse é sincronizado, não o teclado.
 - **Sincronizar pela proporção da janela** - quando as janelas têm tamanhos ou posições diferentes, as ações são casadas pela posição *relativa* em vez de coordenadas exatas.
@@ -89,10 +76,6 @@ Para parar, clique em **Parar sincronização** (ou **Ctrl + 2**). Para uma paus
 - **Execute várias cópias da ferramenta** - cada cópia tem seu próprio número e seu próprio atalho de Pausa.
 - **9 idiomas** - troque na hora pelo botão 🌐, sem reiniciar.
 
----
-
-## A janela principal
-
 ### 🪟 Painel esquerdo - Janelas abertas
 
 Uma lista ao vivo de todas as janelas abertas no seu computador.
@@ -101,6 +84,8 @@ Uma lista ao vivo de todas as janelas abertas no seu computador.
 - **Caixa de busca** - digite parte do nome de uma janela para filtrar a lista.
 - **Adicionar correspondentes** - adiciona com um clique todas as janelas que correspondem à busca (funciona depois que você digita algo na caixa de busca). Ótimo quando há mais de 10 janelas para adicionar.
 - **Apenas a Área de Trabalho atual** - oculta as janelas que estão em outras áreas de trabalho virtuais.
+
+<img alt="Mouse Synchronization: 🪟 Painel esquerdo - Janelas abertas" src="docs/screenshots/en/search.webp" width="760">
 
 ### ➕ Abrir mais janelas
 
@@ -113,6 +98,8 @@ Quer mais cópias de um programa? Clique em uma janela na lista **Janelas aberta
 - **Organizar** - arruma as janelas sincronizadas em uma grade uniforme nos monitores marcados em **Selecionar monitor**.
 - **Selecionar monitor** - marque as telas onde organizar as janelas. A **estrela** indica sua tela "principal"; é apenas um rótulo dentro do app e **não** altera as configurações do Windows.
 
+<img alt="Mouse Synchronization: ↔️ Coluna do meio - ações" src="docs/screenshots/en/arrange.webp" width="760">
+
 ### ⭐ Painel direito - Lista de sincronização
 
 As janelas que vão seguir a líder.
@@ -122,12 +109,41 @@ As janelas que vão seguir a líder.
 
 Enquanto uma janela está na lista de sincronização, o app acrescenta um pequeno número como `[1]`, `[2]` ao título para você diferenciá-las. Os títulos originais voltam quando você remove a janela ou fecha o app.
 
+<img alt="Mouse Synchronization: ⭐ Painel direito - Lista de sincronização" src="docs/screenshots/en/main.webp" width="760">
+
 ### ▶️ Barra inferior - controles
 
 - **Iniciar / Pausar / Parar sincronização** - inicia, pausa ou para a sincronização. As caixinhas abaixo de cada botão são o atalho de teclado dele.
 - **Sincronizar pela proporção da janela** - **ative** se suas janelas têm tamanhos ou posições diferentes; deixe **desativado** se todas têm o mesmo tamanho e estão alinhadas.
 - **🏠** - abre o site da Duck Martians ([duckmartians.info](https://duckmartians.info)).
 - **🌐** - muda o idioma do app (English, Tiếng Việt, বাংলা, हिन्दी, Português (Brasil), Русский, Türkçe, اردو, 简体中文).
+
+### Selo de status flutuante
+
+Quando a sincronização começa, um pequeno selo aparece no canto da tela: **verde** = sincronizando, **âmbar** = pausado. **Clique no selo** para pausar ou retomar - útil quando outras janelas cobrem o app. Ele some quando você pressiona Parar.
+
+### Executar várias cópias da ferramenta
+
+Você pode abrir o Mouse Synchronization mais de uma vez. Cada cópia recebe seu próprio número ("Instância 1", "Instância 2"…) mostrado no título e no botão Pausar, e seu próprio atalho de Pausa padrão (**Alt + o número dela**), para que você possa pausá-las de forma independente.
+
+---
+
+## Grátis
+
+O Mouse Synchronization é **gratuito**: sem conta, sem chave de ativação, sem anúncios. Não precisa de direitos de administrador para janelas normais (veja a seção Solução de problemas abaixo para janelas executadas como administrador).
+
+---
+
+## Requisitos e detalhes
+
+| | |
+|---|---|
+| **Sistema operacional** | Windows (não há versão para macOS) |
+| **Instalação** | Execute `Mouse-Synchronization-setup.exe`; ele instala só para o seu usuário, sem precisar de direitos de administrador |
+| **Direitos de administrador** | Não são necessários. Só se uma janela que você quer controlar estiver rodando como administrador é que você também precisa abrir o app com *Executar como administrador*. |
+| **Dados salvos** | Idioma e atalhos de teclado em `%APPDATA%\Mouse Synchronization\settings.ini` |
+| **Idiomas** | English, Tiếng Việt, বাংলা, हिन्दी, Português (Brasil), Русский, Türkçe, اردو, 简体中文 |
+| **Versão** | [Veja a versão mais recente no GitHub](https://github.com/duckmartians/Mouse-Synchronization/releases/latest) |
 
 ---
 
@@ -141,13 +157,7 @@ Enquanto uma janela está na lista de sincronização, o app acrescenta um peque
 
 **Mudar um atalho:** clique em uma caixa de atalho, digite as teclas desejadas (por exemplo `Ctrl` na primeira caixa e `F5` na segunda) e clique fora. As caixas de atalho ficam **bloqueadas durante a sincronização** - pare primeiro para alterá-las. Seus atalhos são lembrados na próxima vez que você abrir o app.
 
-## Selo de status flutuante
-
-Quando a sincronização começa, um pequeno selo aparece no canto da tela: **verde** = sincronizando, **âmbar** = pausado. **Clique no selo** para pausar ou retomar - útil quando outras janelas cobrem o app. Ele some quando você pressiona Parar.
-
-## Executar várias cópias da ferramenta
-
-Você pode abrir o Mouse Synchronization mais de uma vez. Cada cópia recebe seu próprio número ("Instância 1", "Instância 2"…) mostrado no título e no botão Pausar, e seu próprio atalho de Pausa padrão (**Alt + o número dela**), para que você possa pausá-las de forma independente.
+<img alt="Mouse Synchronization: Atalhos de teclado" src="docs/screenshots/en/hotkeys.webp" width="760">
 
 ---
 
@@ -174,3 +184,52 @@ Nada mais é salvo, e o app não envia nada para lugar nenhum - as ações do mo
 **"Abrir mais" abre uma cópia que fecha na hora** - esse programa só permite uma cópia de si mesmo.
 
 **O Windows bloqueia com "O Windows protegeu o computador"** - clique em **Mais informações → Executar assim mesmo**. O app é assinado digitalmente por DUCKMARTIANS (clique com o botão direito no `.exe` → **Propriedades** → **Assinaturas Digitais** para conferir). Uma versão nova ainda pode ser sinalizada por um tempo - não é vírus.
+
+---
+
+## Perguntas frequentes
+
+**É grátis?**<br>
+Sim. Grátis, sem conta nem chave de ativação.
+
+**Nada acontece quando pressiono Iniciar?**<br>
+Escolha uma janela líder (estrela dourada ★) e adicione pelo menos 2 janelas à Lista de sincronização.
+
+**Uma janela que eu quero não está na lista?**<br>
+Clique em **Atualizar**. Se a janela estiver em outra área de trabalho virtual, desmarque "Apenas a Área de Trabalho atual".
+
+**As outras janelas não reagem quando eu clico?**<br>
+Você precisa agir dentro da janela líder enquanto a sincronização está rodando (selo verde). Se uma janela de destino roda como administrador, abra o app com *Executar como administrador*.
+
+**E se minhas janelas tiverem tamanhos diferentes?**<br>
+Ative "Sincronizar pela proporção da janela" ou use **Organizar** para arrumá-las em uma grade uniforme.
+
+**Ele sincroniza o teclado?**<br>
+Não. Ele só repete as ações do mouse: cliques, rolagem e clicar e arrastar.
+
+**Por que os títulos das janelas mostram [1], [2]?**<br>
+O app numera as janelas para você diferenciá-las; os títulos originais voltam quando você remove uma janela da lista ou fecha o app.
+
+**Existe versão para macOS?**<br>
+Não, o app só roda no Windows.
+
+---
+
+## Documentação
+
+- [Guia detalhado (em inglês)](docs/GUIDE.md)
+
+---
+
+## Mais ferramentas
+
+- [Cookie Exporter](https://duckspace.net/en/cookie-exporter/)
+- [G-Labs Video Downloader](https://duckspace.net/en/video-downloader/)
+- [Word Counter &amp; Character Counter](https://duckspace.net/en/word-counter/)
+- [Ver todos os apps](https://duckspace.net/en/apps/)
+
+---
+
+<p align="center"><a href="https://duckspace.net/en/">duckspace.net</a> · <a href="https://www.youtube.com/@duckmartians">YouTube</a> · <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a></p>
+
+<sub>O Mouse Synchronization é um software independente. Windows é uma marca registrada da Microsoft. Use-o de acordo com os termos dos programas ou jogos que você controla.</sub>

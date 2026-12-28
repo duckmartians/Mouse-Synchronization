@@ -1,4 +1,4 @@
-<h1 align="center">Mouse Synchronization</h1>
+<h1 align="center">Mouse Synchronization: ایک ماؤس سے کئی ونڈوز کنٹرول کریں</h1>
 
 <p align="center"><b>ایک ہی ماؤس سے بیک وقت کئی ونڈوز کنٹرول کریں - ایک لیڈر ونڈو میں کلک، اسکرول اور ڈریگ کریں، اور فہرست کی باقی سب ونڈوز اسی لمحے بالکل وہی کرتی ہیں۔</b></p>
 
@@ -16,18 +16,20 @@
 
 <p align="center">
   <a href="https://github.com/duckmartians/Mouse-Synchronization/releases/latest"><img alt="Windows کے لیے ڈاؤن لوڈ کریں" src="https://img.shields.io/badge/%DA%88%D8%A7%D8%A4%D9%86%20%D9%84%D9%88%DA%88-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>
-  <a href="https://duckspace.net/en/mouse-sync/"><img alt="duckspace.net" src="https://img.shields.io/badge/Website-duckspace.net-E8590C?style=for-the-badge"></a>
+  <a href="https://duckspace.net/en/mouse-sync/"><img alt="ویب سائٹ" src="https://img.shields.io/badge/%D9%88%DB%8C%D8%A8%20%D8%B3%D8%A7%D8%A6%D9%B9-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
 
 <p align="center"><a href="https://duckspace.net/en/mouse-sync/"><img alt="Mouse Synchronization - Control many windows with one mouse" src="docs/screenshots/en/cover.webp" width="860"></a></p>
 
-<p align="center"><b><a href="https://duckspace.net/en/mouse-sync/">duckspace.net/en/mouse-sync</a></b></p>
+مفت Windows ایپ: ایک لیڈر ونڈو میں ہر کلک، اسکرول اور ڈریگ اسی لمحے باقی ونڈوز میں دہرایا جاتا ہے۔ گرِڈ میں ترتیب اور کی بورڈ شارٹ کٹ۔
+
+**مکمل گائیڈ، اسکرین شاٹس اور ویڈیوز: [duckspace.net/en/mouse-sync](https://duckspace.net/en/mouse-sync/)**
 
 ---
 
-## انسٹال کریں
+## شروع کریں
 
-### مرحلہ 1 - ڈاؤن لوڈ کریں
+### ڈاؤن لوڈ
 
 تازہ ترین بِلڈ **[Releases](https://github.com/duckmartians/Mouse-Synchronization/releases/latest)** سے ڈاؤن لوڈ کریں:
 
@@ -35,7 +37,7 @@
 |---|---|---|
 | 🪟 **Windows** | [Mouse-Synchronization-setup.exe](https://github.com/duckmartians/Mouse-Synchronization/releases/latest/download/Mouse-Synchronization-setup.exe) | Windows 10/11 (64-bit) کے لیے انسٹالر، ایڈمن اجازت کی ضرورت نہیں۔ macOS ورژن موجود نہیں۔ |
 
-### مرحلہ 2 - انسٹال کریں
+### انسٹال کریں
 
 <details open>
 <summary><b>🪟 Windows پر</b></summary>
@@ -47,13 +49,7 @@
 
 </details>
 
-### مرحلہ 3 - مفت، کوئی اکاؤنٹ نہیں
-
-Mouse Synchronization **مفت** ہے: کوئی اکاؤنٹ نہیں، کوئی ایکٹیویشن کی نہیں، کوئی اشتہار نہیں۔ عام ونڈوز کے لیے ایڈمنسٹریٹر اختیارات کی ضرورت نہیں (ایڈمنسٹریٹر کے طور پر چلنے والی ونڈوز کے لیے نیچے "مسائل کا حل" دیکھیں)۔
-
----
-
-## پہلی بار چلانا
+### ابتدائی مراحل
 
 1. **وہ ونڈوز کھولیں جنہیں کنٹرول کرنا ہے** - مثلاً ایک ہی پروگرام کی کئی کاپیاں۔
 2. **Mouse Synchronization چلائیں۔** بایاں پینل، **کھلی ونڈوز**، ابھی کھلی ہر چیز دکھاتا ہے۔
@@ -68,16 +64,7 @@ Mouse Synchronization **مفت** ہے: کوئی اکاؤنٹ نہیں، کوئی
 
 ## خصوصیات
 
-<p align="center"><img src="docs/screenshots/en/cover.webp" alt="Mouse Synchronization" width="900"></p>
-
-<p align="center">
-  <img src="docs/screenshots/en/main.webp" alt="Star the leader window" width="48%">
-  <img src="docs/screenshots/en/running.webp" alt="One mouse, many windows" width="48%">
-  <img src="docs/screenshots/en/search.webp" alt="Find and add windows" width="48%">
-  <img src="docs/screenshots/en/arrange.webp" alt="Arrange into a grid" width="48%">
-  <img src="docs/screenshots/en/hotkeys.webp" alt="Hotkeys" width="48%">
-  <img src="docs/screenshots/en/languages.webp" alt="Nine languages" width="48%">
-</p>
+<img alt="Mouse Synchronization: Mouse Synchronization" src="docs/screenshots/en/running.webp" width="760">
 
 - **ایک ماؤس، کئی ونڈوز** - لیڈر ونڈو کے اندر بائیں، دائیں اور درمیانی کلک، اسکرول اور کلک کر کے ڈریگ بیک وقت سِنک فہرست کی ہر ونڈو کو بھیجے جاتے ہیں۔ صرف ماؤس سِنک ہوتا ہے، کی بورڈ نہیں۔
 - **ونڈو تناسب کے مطابق سِنک کریں** - جب ونڈوز کا سائز یا جگہ مختلف ہو، تو عمل درست کوآرڈینیٹس کے بجائے *نسبتی* جگہ کے مطابق ملائے جاتے ہیں۔
@@ -89,10 +76,6 @@ Mouse Synchronization **مفت** ہے: کوئی اکاؤنٹ نہیں، کوئی
 - **ٹول کی کئی کاپیاں چلائیں** - ہر کاپی کا اپنا نمبر اور اپنا روکیں شارٹ کٹ ہوتا ہے۔
 - **9 زبانیں** - 🌐 بٹن سے فوراً بدلیں، ری اسٹارٹ کی ضرورت نہیں۔
 
----
-
-## مرکزی ونڈو
-
 ### 🪟 بایاں پینل - کھلی ونڈوز
 
 آپ کے کمپیوٹر پر کھلی ہر ونڈو کی لائیو فہرست۔
@@ -101,6 +84,8 @@ Mouse Synchronization **مفت** ہے: کوئی اکاؤنٹ نہیں، کوئی
 - **سرچ باکس** - فہرست فلٹر کرنے کے لیے ونڈو کے نام کا کچھ حصہ لکھیں۔
 - **تمام مماثل شامل کریں** - آپ کی تلاش سے ملنے والی ہر ونڈو ایک کلک میں شامل کرتا ہے (سرچ باکس میں کچھ لکھنے کے بعد ہی کام کرتا ہے)۔ 10+ ونڈوز شامل کرنی ہوں تو بہت کارآمد۔
 - **صرف موجودہ ڈیسک ٹاپ** - دوسرے ورچوئل ڈیسک ٹاپس پر موجود ونڈوز چھپاتا ہے۔
+
+<img alt="Mouse Synchronization: 🪟 بایاں پینل - کھلی ونڈوز" src="docs/screenshots/en/search.webp" width="760">
 
 ### ➕ مزید ونڈوز کھولیں
 
@@ -113,6 +98,8 @@ Mouse Synchronization **مفت** ہے: کوئی اکاؤنٹ نہیں، کوئی
 - **ترتیب دیں** - سِنک ونڈوز کو **مانیٹر منتخب کریں** میں ٹک کیے گئے مانیٹرز پر برابر گرِڈ میں سجائیں۔
 - **مانیٹر منتخب کریں** - جن اسکرینوں پر ونڈوز سجانی ہیں انہیں ٹک کریں۔ **ستارہ** آپ کی "مرکزی" اسکرین کی نشاندہی کرتا ہے؛ یہ صرف ایپ کے اندر کا لیبل ہے اور Windows کی سیٹنگز **نہیں** بدلتا۔
 
+<img alt="Mouse Synchronization: ↔️ درمیانی کالم - عمل" src="docs/screenshots/en/arrange.webp" width="760">
+
 ### ⭐ دایاں پینل - سِنک فہرست
 
 وہ ونڈوز جو آپ کی لیڈر ونڈو کی پیروی کریں گی۔
@@ -122,12 +109,41 @@ Mouse Synchronization **مفت** ہے: کوئی اکاؤنٹ نہیں، کوئی
 
 جب کوئی ونڈو سِنک فہرست میں ہوتی ہے، ایپ اس کے عنوان میں `[1]`، `[2]` جیسا چھوٹا نمبر جوڑ دیتی ہے تاکہ آپ انہیں الگ پہچان سکیں۔ ونڈو ہٹانے یا ایپ بند کرنے پر اصل عنوان واپس آ جاتے ہیں۔
 
+<img alt="Mouse Synchronization: ⭐ دایاں پینل - سِنک فہرست" src="docs/screenshots/en/main.webp" width="760">
+
 ### ▶️ نیچے کی پٹی - کنٹرول
 
 - **شروع کریں / روکیں / سِنک بند کریں** - سِنک چلائیں، روکیں یا بند کریں۔ ہر بٹن کے نیچے چھوٹے خانے اس کا کی بورڈ شارٹ کٹ ہیں۔
 - **ونڈو تناسب کے مطابق سِنک کریں** - اگر ونڈوز مختلف سائز یا مختلف جگہوں پر ہیں تو **آن** کریں؛ اگر سب ایک سائز کی اور سیدھی قطار میں ہیں تو **آف** رکھیں۔
 - **🏠** - Duck Martians ویب سائٹ کھولتا ہے ([duckmartians.info](https://duckmartians.info))۔
 - **🌐** - ایپ کی زبان بدلیں (English, Tiếng Việt, বাংলা, हिन्दी, Português (Brasil), Русский, Türkçe, اردو, 简体中文)۔
+
+### تیرتا اسٹیٹس بیج
+
+سِنک شروع ہونے پر اسکرین کے کونے میں ایک چھوٹا بیج نظر آتا ہے: **سبز** = سِنک جاری ہے، **امبر** = رکا ہوا۔ روکنے یا جاری رکھنے کے لیے **بیج پر کلک کریں** - اس وقت کارآمد جب دوسری ونڈوز ایپ کو ڈھک دیں۔ بند دبانے پر یہ غائب ہو جاتا ہے۔
+
+### ٹول کی کئی کاپیاں چلانا
+
+آپ Mouse Synchronization کو ایک سے زیادہ بار کھول سکتے ہیں۔ ہر کاپی کو اپنا نمبر ("کاپی 1"، "کاپی 2"…) ملتا ہے جو عنوان اور روکیں بٹن پر دکھتا ہے، اور اپنا ڈیفالٹ روکیں شارٹ کٹ (**Alt + اس کا نمبر**)، تاکہ آپ انہیں الگ الگ روک سکیں۔
+
+---
+
+## مفت
+
+Mouse Synchronization **مفت** ہے: کوئی اکاؤنٹ نہیں، کوئی ایکٹیویشن کی نہیں، کوئی اشتہار نہیں۔ عام ونڈوز کے لیے ایڈمنسٹریٹر اختیارات کی ضرورت نہیں (ایڈمنسٹریٹر کے طور پر چلنے والی ونڈوز کے لیے نیچے "مسائل کا حل" دیکھیں)۔
+
+---
+
+## ضروریات اور تفصیلات
+
+| | |
+|---|---|
+| **آپریٹنگ سسٹم** | Windows (macOS ورژن موجود نہیں) |
+| **انسٹالیشن** | `Mouse-Synchronization-setup.exe` چلائیں؛ یہ صرف آپ کے لیے انسٹال ہوتا ہے، ایڈمن اجازت کی ضرورت نہیں |
+| **ایڈمنسٹریٹر اختیارات** | ضروری نہیں۔ صرف اس صورت میں ایپ کو بھی *Run as administrator* سے کھولنا ہوگا جب وہ ونڈو جسے آپ کنٹرول کرنا چاہتے ہیں ایڈمنسٹریٹر کے طور پر چل رہی ہو۔ |
+| **محفوظ شدہ ڈیٹا** | زبان اور کی بورڈ شارٹ کٹ `%APPDATA%\Mouse Synchronization\settings.ini` میں |
+| **زبانیں** | English, Tiếng Việt, বাংলা, हिन्दी, Português (Brasil), Русский, Türkçe, اردو, 简体中文 |
+| **ورژن** | [GitHub پر تازہ ترین ریلیز دیکھیں](https://github.com/duckmartians/Mouse-Synchronization/releases/latest) |
 
 ---
 
@@ -141,13 +157,7 @@ Mouse Synchronization **مفت** ہے: کوئی اکاؤنٹ نہیں، کوئی
 
 **شارٹ کٹ بدلیں:** کسی شارٹ کٹ خانے پر کلک کریں، مطلوبہ کیز لکھیں (مثلاً پہلے خانے میں `Ctrl` اور دوسرے میں `F5`)، پھر باہر کلک کریں۔ **سِنک کے دوران شارٹ کٹ خانے لاک رہتے ہیں** - بدلنے کے لیے پہلے بند کریں۔ اگلی بار ایپ کھولنے پر آپ کے شارٹ کٹ یاد رہتے ہیں۔
 
-## تیرتا اسٹیٹس بیج
-
-سِنک شروع ہونے پر اسکرین کے کونے میں ایک چھوٹا بیج نظر آتا ہے: **سبز** = سِنک جاری ہے، **امبر** = رکا ہوا۔ روکنے یا جاری رکھنے کے لیے **بیج پر کلک کریں** - اس وقت کارآمد جب دوسری ونڈوز ایپ کو ڈھک دیں۔ بند دبانے پر یہ غائب ہو جاتا ہے۔
-
-## ٹول کی کئی کاپیاں چلانا
-
-آپ Mouse Synchronization کو ایک سے زیادہ بار کھول سکتے ہیں۔ ہر کاپی کو اپنا نمبر ("کاپی 1"، "کاپی 2"…) ملتا ہے جو عنوان اور روکیں بٹن پر دکھتا ہے، اور اپنا ڈیفالٹ روکیں شارٹ کٹ (**Alt + اس کا نمبر**)، تاکہ آپ انہیں الگ الگ روک سکیں۔
+<img alt="Mouse Synchronization: کی بورڈ شارٹ کٹ" src="docs/screenshots/en/hotkeys.webp" width="760">
 
 ---
 
@@ -174,3 +184,52 @@ Mouse Synchronization **مفت** ہے: کوئی اکاؤنٹ نہیں، کوئی
 **"مزید کھولیں" ایسی کاپی کھولتا ہے جو فوراً بند ہو جاتی ہے** - وہ پروگرام اپنی صرف ایک کاپی چلنے دیتا ہے۔
 
 **Windows "Windows protected your PC" پر روک دیتا ہے** - **More info → Run anyway** پر کلک کریں۔ ایپ پر DUCKMARTIANS کے ڈیجیٹل دستخط ہیں (جانچنے کے لیے `.exe` پر رائٹ کلک → **Properties** → **Digital Signatures**)۔ نیا ورژن کچھ عرصہ فلیگ ہو سکتا ہے - یہ وائرس نہیں ہے۔
+
+---
+
+## عام سوالات
+
+**کیا یہ مفت ہے؟**<br>
+جی ہاں۔ مفت، کوئی اکاؤنٹ یا ایکٹیویشن کی نہیں۔
+
+**“شروع کریں” دبانے پر کچھ نہیں ہوتا؟**<br>
+ایک لیڈر ونڈو منتخب کریں (سنہرا ستارہ ★) اور سِنک فہرست میں کم از کم 2 ونڈوز شامل کریں۔
+
+**مطلوبہ ونڈو فہرست میں نہیں ہے؟**<br>
+**تازہ کریں** پر کلک کریں۔ اگر ونڈو کسی دوسرے ورچوئل ڈیسک ٹاپ پر ہے تو “صرف موجودہ ڈیسک ٹاپ” کا ٹک ہٹا دیں۔
+
+**کلک کرنے پر دوسری ونڈوز ردِعمل نہیں دیتیں؟**<br>
+سِنک جاری ہونے کے دوران (سبز بیج) آپ کو لیڈر ونڈو کے اندر ہی عمل کرنا ہوگا۔ اگر کوئی ہدف ونڈو ایڈمنسٹریٹر کے طور پر چل رہی ہے تو ایپ کو *Run as administrator* سے کھولیں۔
+
+**اگر میری ونڈوز کے سائز مختلف ہوں تو؟**<br>
+“ونڈو تناسب کے مطابق سِنک کریں” آن کریں، یا انہیں برابر گرِڈ میں سجانے کے لیے **ترتیب دیں** استعمال کریں۔
+
+**کیا یہ کی بورڈ بھی سِنک کرتی ہے؟**<br>
+نہیں۔ یہ صرف ماؤس کے عمل دہراتی ہے: کلک، اسکرول اور کلک کر کے ڈریگ۔
+
+**ونڈو کے عنوان میں [1]، [2] کیوں نظر آتا ہے؟**<br>
+ایپ انہیں نمبر دیتی ہے تاکہ آپ انہیں الگ پہچان سکیں؛ ونڈو کو فہرست سے ہٹانے یا ایپ بند کرنے پر اصل عنوان واپس آ جاتے ہیں۔
+
+**کیا macOS ورژن موجود ہے؟**<br>
+نہیں، ایپ صرف Windows پر چلتی ہے۔
+
+---
+
+## دستاویزات
+
+- [تفصیلی گائیڈ (انگریزی)](docs/GUIDE.md)
+
+---
+
+## مزید ٹولز
+
+- [Cookie Exporter](https://duckspace.net/en/cookie-exporter/)
+- [G-Labs Video Downloader](https://duckspace.net/en/video-downloader/)
+- [Word Counter &amp; Character Counter](https://duckspace.net/en/word-counter/)
+- [تمام ایپس دیکھیں](https://duckspace.net/en/apps/)
+
+---
+
+<p align="center"><a href="https://duckspace.net/en/">duckspace.net</a> · <a href="https://www.youtube.com/@duckmartians">YouTube</a> · <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a></p>
+
+<sub>Mouse Synchronization ایک آزاد سافٹ ویئر ہے۔ Windows، Microsoft کا ٹریڈ مارک ہے۔ اسے ان سافٹ ویئر یا گیمز کی شرائط کے مطابق استعمال کریں جنہیں آپ کنٹرول کرتے ہیں۔</sub>
