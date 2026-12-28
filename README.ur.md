@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duckmartians/Mouse-Synchronization/releases/latest"><img alt="Windows کے لیے ڈاؤن لوڈ کریں" src="https://img.shields.io/badge/%DA%88%D8%A7%D8%A4%D9%86%20%D9%84%D9%88%DA%88-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>
-  <a href="https://duckspace.net/en/mouse-sync/"><img alt="ویب سائٹ" src="https://img.shields.io/badge/%D9%88%DB%8C%D8%A8%20%D8%B3%D8%A7%D8%A6%D9%B9-duckspace.net-E8590C?style=for-the-badge"></a>
+  <a href="https://github.com/duckmartians/Mouse-Synchronization/releases/latest"><img alt="Windows کے لیے ڈاؤن لوڈ کریں" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>
+  <a href="https://duckspace.net/en/mouse-sync/"><img alt="ویب سائٹ" src="https://img.shields.io/badge/Website-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
 
 <p align="center"><a href="https://duckspace.net/en/mouse-sync/"><img alt="Mouse Synchronization - Control many windows with one mouse" src="docs/screenshots/en/cover.webp" width="860"></a></p>
