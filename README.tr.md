@@ -91,6 +91,8 @@ Bilgisayarınızdaki tüm açık pencerelerin canlı listesi.
 
 Bir programın daha fazla kopyasını mı istiyorsunuz? **Açık pencereler** listesinde bir pencereye tıklayın, **Pencere sayısı**'nı (1-20) ayarlayın ve **Daha fazla aç**'a tıklayın. Uygulama o pencerenin arkasındaki programı bulur ve ek kopyalar başlatır. Bazı programlar kendilerinin yalnızca bir kopyasına izin verir - fazlalıkları kendileri kapatır; bu programın kuralıdır, hata değildir.
 
+<img alt="Mouse Synchronization: Daha fazla pencere aç" src="docs/screenshots/en/more.webp" width="760">
+
 ### ↔️ Orta sütun - işlemler
 
 - **Ekle → / ← Kaldır / Tümünü kaldır** - pencereleri eşitleme listesine ekler veya listeden çıkarır.
@@ -118,13 +120,19 @@ Bir pencere eşitleme listesindeyken, uygulama onları ayırt edebilmeniz için 
 - **🏠** - Duck Martians web sitesini açar ([duckmartians.info](https://duckmartians.info)).
 - **🌐** - uygulamanın dilini değiştirir (English, Tiếng Việt, বাংলা, हिन्दी, Português (Brasil), Русский, Türkçe, اردو, 简体中文).
 
+<img alt="Mouse Synchronization: Alt çubuk - kontroller" src="docs/screenshots/en/ratio.webp" width="760">
+
 ### Yüzen durum rozeti
 
 Eşitleme başladığında ekranın köşesinde küçük bir rozet belirir: **yeşil** = eşitleniyor, **kehribar** = duraklatıldı. Duraklatmak veya devam ettirmek için **rozete tıklayın** - diğer pencereler uygulamayı kapattığında çok kullanışlıdır. Durdur'a bastığınızda kaybolur.
 
+<img alt="Mouse Synchronization: Yüzen durum rozeti" src="docs/screenshots/en/badge.webp" width="760">
+
 ### Aracın birden fazla kopyasını çalıştırma
 
 Mouse Synchronization'ı birden fazla kez açabilirsiniz. Her kopya, başlığında ve Duraklat düğmesinde görünen kendi numarasını ("Kopya 1", "Kopya 2"…) ve kendi varsayılan Duraklat kısayolunu (**Alt + kendi numarası**) alır; böylece onları birbirinden bağımsız duraklatabilirsiniz.
+
+<img alt="Mouse Synchronization: Aracın birden fazla kopyasını çalıştırma" src="docs/screenshots/en/copies.webp" width="760">
 
 ---
 

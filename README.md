@@ -75,6 +75,8 @@ Click the star ☆ next to a window in the **Sync list** to make it the leader; 
 
 Turn it on when windows differ in size or position: actions are matched by relative position instead of exact coordinates. Leave it off when all windows are the same size and lined up.
 
+<img alt="Mouse Synchronization: Sync by window ratio" src="docs/screenshots/en/ratio.webp" width="760">
+
 ### Find and add windows fast
 
 The **Open windows** panel lists every window live, with a search box, an **Add all matching** button to add a whole batch at once, an option to show only the current virtual desktop, and a 👁 button to bring a window to the front.
@@ -91,6 +93,8 @@ Tick monitors under **Select monitor** and click **Arrange**: the app tidies you
 
 Select a window, set how many copies (1-20) and click **Open more**: the app finds the program behind that window and launches extra copies. Programs that allow only one copy will close the extras themselves.
 
+<img alt="Mouse Synchronization: Open more windows" src="docs/screenshots/en/more.webp" width="760">
+
 ### Custom hotkeys
 
 Start **Ctrl + 1**, Stop **Ctrl + 2**, Pause / Resume **Alt + 1**. Change them by typing keys into the shortcut boxes (locked while syncing); they are remembered next time you open the app.
@@ -101,9 +105,13 @@ Start **Ctrl + 1**, Stop **Ctrl + 2**, Pause / Resume **Alt + 1**. Change them b
 
 While syncing, a small badge sits in the corner of the screen: green means running, amber means paused. Click it to pause or resume - handy when other windows cover the app.
 
+<img alt="Mouse Synchronization: Floating status badge" src="docs/screenshots/en/badge.webp" width="760">
+
 ### Run several copies of the tool
 
 Open Mouse Synchronization more than once; each copy gets its own number and its own Pause hotkey (Alt + its number). Windows in the list get `[1]`, `[2]`… added to their titles so you can tell them apart; original names come back when you remove them or close the app.
+
+<img alt="Mouse Synchronization: Run several copies of the tool" src="docs/screenshots/en/copies.webp" width="760">
 
 ### Nine interface languages
 

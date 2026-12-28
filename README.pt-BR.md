@@ -91,6 +91,8 @@ Uma lista ao vivo de todas as janelas abertas no seu computador.
 
 Quer mais cópias de um programa? Clique em uma janela na lista **Janelas abertas**, defina o **Nº de janelas** (1-20) e clique em **Abrir mais**. O app encontra o programa por trás daquela janela e abre cópias extras. Alguns programas só permitem uma cópia de si mesmos - eles fecham as extras sozinhos; é uma regra do programa, não um bug.
 
+<img alt="Mouse Synchronization: Abrir mais janelas" src="docs/screenshots/en/more.webp" width="760">
+
 ### ↔️ Coluna do meio - ações
 
 - **Adicionar → / ← Remover / Remover tudo** - move janelas para dentro e para fora da lista de sincronização.
@@ -118,13 +120,19 @@ Enquanto uma janela está na lista de sincronização, o app acrescenta um peque
 - **🏠** - abre o site da Duck Martians ([duckmartians.info](https://duckmartians.info)).
 - **🌐** - muda o idioma do app (English, Tiếng Việt, বাংলা, हिन्दी, Português (Brasil), Русский, Türkçe, اردو, 简体中文).
 
+<img alt="Mouse Synchronization: Barra inferior - controles" src="docs/screenshots/en/ratio.webp" width="760">
+
 ### Selo de status flutuante
 
 Quando a sincronização começa, um pequeno selo aparece no canto da tela: **verde** = sincronizando, **âmbar** = pausado. **Clique no selo** para pausar ou retomar - útil quando outras janelas cobrem o app. Ele some quando você pressiona Parar.
 
+<img alt="Mouse Synchronization: Selo de status flutuante" src="docs/screenshots/en/badge.webp" width="760">
+
 ### Executar várias cópias da ferramenta
 
 Você pode abrir o Mouse Synchronization mais de uma vez. Cada cópia recebe seu próprio número ("Instância 1", "Instância 2"…) mostrado no título e no botão Pausar, e seu próprio atalho de Pausa padrão (**Alt + o número dela**), para que você possa pausá-las de forma independente.
+
+<img alt="Mouse Synchronization: Executar várias cópias da ferramenta" src="docs/screenshots/en/copies.webp" width="760">
 
 ---
 

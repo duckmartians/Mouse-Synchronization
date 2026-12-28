@@ -75,6 +75,8 @@ Bấm ngôi sao ☆ cạnh một cửa sổ trong **Danh sách đồng bộ** đ
 
 Bật khi các cửa sổ khác kích thước hoặc khác vị trí: thao tác được khớp theo vị trí tương đối thay vì toạ độ chính xác. Để tắt nếu các cửa sổ cùng cỡ và thẳng hàng.
 
+<img alt="Mouse Synchronization: Đồng bộ theo tỷ lệ cửa sổ" src="docs/screenshots/vi/ratio.webp" width="760">
+
 ### Tìm và thêm cửa sổ nhanh
 
 Bảng **Cửa sổ đang mở** liệt kê trực tiếp mọi cửa sổ, có ô tìm theo tên, nút **Thêm tất cả khớp** để thêm cả loạt một lần, tuỳ chọn chỉ hiện cửa sổ ở Desktop ảo hiện tại và nút 👁 đưa cửa sổ ra trước.
@@ -91,6 +93,8 @@ Bảng **Cửa sổ đang mở** liệt kê trực tiếp mọi cửa sổ, có 
 
 Chọn một cửa sổ, đặt số lượng (1-20) và bấm **Mở thêm**: ứng dụng tìm chương trình đứng sau cửa sổ đó và mở thêm bản sao. Với chương trình chỉ cho chạy một bản, các bản mở thêm sẽ tự đóng.
 
+<img alt="Mouse Synchronization: Mở thêm cửa sổ" src="docs/screenshots/vi/more.webp" width="760">
+
 ### Phím tắt tuỳ chỉnh
 
 Bắt đầu **Ctrl + 1**, Dừng **Ctrl + 2**, Tạm dừng / Tiếp tục **Alt + 1**. Đổi được bằng cách gõ phím vào ô phím tắt (khoá trong lúc đang đồng bộ) và được ghi nhớ cho lần mở sau.
@@ -101,9 +105,13 @@ Bắt đầu **Ctrl + 1**, Dừng **Ctrl + 2**, Tạm dừng / Tiếp tục **Al
 
 Khi đồng bộ, một huy hiệu nhỏ hiện ở góc màn hình: xanh lá là đang chạy, hổ phách là tạm dừng. Bấm vào huy hiệu để tạm dừng / tiếp tục, tiện khi cửa sổ ứng dụng bị che.
 
+<img alt="Mouse Synchronization: Huy hiệu trạng thái nổi" src="docs/screenshots/vi/badge.webp" width="760">
+
 ### Chạy nhiều phiên của ứng dụng
 
 Mở Mouse Synchronization nhiều lần, mỗi phiên có số riêng và phím Tạm dừng riêng (Alt + số phiên). Cửa sổ trong danh sách được gắn `[1]`, `[2]`… vào tiêu đề để dễ phân biệt; tên gốc trở lại khi bỏ ra hoặc đóng ứng dụng.
+
+<img alt="Mouse Synchronization: Chạy nhiều phiên của ứng dụng" src="docs/screenshots/vi/copies.webp" width="760">
 
 ### Giao diện 9 ngôn ngữ
 

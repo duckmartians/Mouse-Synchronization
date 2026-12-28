@@ -91,6 +91,8 @@
 
 想要某个程序的更多副本？在 **打开的窗口** 列表中点选一个窗口，设置 **窗口数量**（1-20），然后点击 **打开更多**。应用会找到该窗口背后的程序并启动额外的副本。有些程序只允许运行一个自身副本--它们会自行关闭多余的副本；这是该程序的规则，不是本工具的错误。
 
+<img alt="Mouse Synchronization: 打开更多窗口" src="docs/screenshots/en/more.webp" width="760">
+
 ### ↔️ 中间栏 - 操作
 
 - **添加 → / ← 移除 / 全部移除**--把窗口移入或移出同步列表。
@@ -118,13 +120,19 @@
 - **🏠**--打开 Duck Martians 网站（[duckmartians.info](https://duckmartians.info)）。
 - **🌐**--切换应用语言（English、Tiếng Việt、বাংলা、हिन्दी、Português (Brasil)、Русский、Türkçe、اردو、简体中文）。
 
+<img alt="Mouse Synchronization: 底部栏 - 控制" src="docs/screenshots/en/ratio.webp" width="760">
+
 ### 悬浮状态徽标
 
 同步开始后，屏幕角落会出现一个小徽标：**绿色** = 同步中，**琥珀色** = 已暂停。**点击徽标**即可暂停或继续--当其他窗口挡住应用时很方便。按下停止后徽标消失。
 
+<img alt="Mouse Synchronization: 悬浮状态徽标" src="docs/screenshots/en/badge.webp" width="760">
+
 ### 同时运行多个工具副本
 
 你可以多次打开 Mouse Synchronization。每个副本都有自己的编号（"实例 1"、"实例 2"……），显示在标题和暂停按钮上，并有各自默认的暂停快捷键（**Alt + 它的编号**），因此可以分别暂停。
+
+<img alt="Mouse Synchronization: 同时运行多个工具副本" src="docs/screenshots/en/copies.webp" width="760">
 
 ---
 
