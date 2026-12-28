@@ -7,16 +7,21 @@
   <a href="README.vi.md">Tiếng Việt</a> ·
   <a href="README.bn.md">বাংলা</a> ·
   <b>हिन्दी</b> ·
-  <a href="README.pt_BR.md">Português (BR)</a> ·
+  <a href="README.pt-BR.md">Português (BR)</a> ·
   <a href="README.ru.md">Русский</a> ·
   <a href="README.tr.md">Türkçe</a> ·
   <a href="README.ur.md">اردو</a> ·
-  <a href="README.zh_CN.md">简体中文</a>
+  <a href="README.zh-CN.md">简体中文</a>
 </p>
 
 <p align="center">
   <a href="https://github.com/duckmartians/Mouse-Synchronization/releases/latest"><img alt="Windows के लिए डाउनलोड करें" src="https://img.shields.io/badge/%E0%A4%A1%E0%A4%BE%E0%A4%89%E0%A4%A8%E0%A4%B2%E0%A5%8B%E0%A4%A1-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>
+  <a href="https://duckspace.net/en/mouse-sync/"><img alt="duckspace.net" src="https://img.shields.io/badge/Website-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
+
+<p align="center"><a href="https://duckspace.net/en/mouse-sync/"><img alt="Mouse Synchronization - Control many windows with one mouse" src="docs/screenshots/en/cover.webp" width="860"></a></p>
+
+<p align="center"><b><a href="https://duckspace.net/en/mouse-sync/">duckspace.net/en/mouse-sync</a></b></p>
 
 ---
 

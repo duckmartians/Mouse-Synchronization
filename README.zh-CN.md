@@ -7,7 +7,7 @@
   <a href="README.vi.md">Tiếng Việt</a> ·
   <a href="README.bn.md">বাংলা</a> ·
   <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.pt_BR.md">Português (BR)</a> ·
+  <a href="README.pt-BR.md">Português (BR)</a> ·
   <a href="README.ru.md">Русский</a> ·
   <a href="README.tr.md">Türkçe</a> ·
   <a href="README.ur.md">اردو</a> ·
@@ -16,7 +16,12 @@
 
 <p align="center">
   <a href="https://github.com/duckmartians/Mouse-Synchronization/releases/latest"><img alt="下载 Windows 版" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>
+  <a href="https://duckspace.net/en/mouse-sync/"><img alt="duckspace.net" src="https://img.shields.io/badge/Website-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
+
+<p align="center"><a href="https://duckspace.net/en/mouse-sync/"><img alt="Mouse Synchronization - Control many windows with one mouse" src="docs/screenshots/en/cover.webp" width="860"></a></p>
+
+<p align="center"><b><a href="https://duckspace.net/en/mouse-sync/">duckspace.net/en/mouse-sync</a></b></p>
 
 ---
 
